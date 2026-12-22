@@ -1,6 +1,7 @@
-<img width="1231" height="668" alt="image" src="https://github.com/user-attachments/assets/23c82170-f6a4-4354-bc20-bbb6b0a30e39" />
+<img width="4564" height="896" alt="Header" src="https://github.com/user-attachments/assets/017b14b6-2493-4210-bc07-c6e1776667d7" />
+
 <p align="center">
-  <img src="[./assets/Header.jpg](https://github.com/user-attachments/assets/23c82170-f6a4-4354-bc20-bbb6b0a30e39" alt="Jheferson Richard Vargas Ludeña — Banner de Perfil" width="100%" />
+  <img src="https://github.com/user-attachments/assets/017b14b6-2493-4210-bc07-c6e1776667d7" alt="Jheferson Richard Vargas Ludeña — Banner de Perfil" width="100%" />
 </p>
 
 <h1 align="center">Jheferson Richard Vargas Ludeña</h1>
