@@ -1,5 +1,3 @@
-<img width="4564" height="896" alt="Header" src="https://github.com/user-attachments/assets/017b14b6-2493-4210-bc07-c6e1776667d7" />
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/017b14b6-2493-4210-bc07-c6e1776667d7" alt="Jheferson Richard Vargas Ludeña — Banner de Perfil" width="100%" />
 </p>
