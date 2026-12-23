@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Contribution Snake and Trophies
 
 on:
   schedule:
@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   generate:
-    name: Generate and deploy snake SVGs
+    name: Generate and deploy profile SVGs
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
@@ -27,6 +27,22 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate github-trophy-dark.svg
+        uses: ryo-ma/github-profile-trophy@master
+        with:
+          username: ${{ github.repository_owner }}
+          output_path: dist/github-trophy-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: tokyonight
+
+      - name: Generate github-trophy.svg
+        uses: ryo-ma/github-profile-trophy@master
+        with:
+          username: ${{ github.repository_owner }}
+          output_path: dist/github-trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: flat
 
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
