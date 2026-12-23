@@ -123,7 +123,7 @@ Me apasiona diseñar y construir soluciones tecnológicas bien estructuradas, co
   <p align="center">
     <a href="https://github.com/JheffDeve">
       <img
-        src="https://github-profile-trophy.vercel.app/?username=JheffDeve&theme=tokyonight&no-frame=false&column=6&margin-w=12&margin-h=12"
+        src="https://github-profile-trophy-seven-murex.vercel.app/?username=JheffDeve&theme=tokyonight&no-frame=false&column=6&margin-w=12&margin-h=12"
         alt="Trofeos de perfil de GitHub de JheffDeve"
       />
     </a>
