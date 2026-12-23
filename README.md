@@ -175,10 +175,7 @@ Me apasiona diseñar y construir soluciones tecnológicas bien estructuradas, co
       media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/JheffDeve/Jheffdeve/output/github-snake.svg"
     />
-    <img
-      alt="Animación de contribuciones de GitHub"
-      src="https://raw.githubusercontent.com/JheffDeve/Jheffdeve/output/github-contribution-grid-snake.svg?"
-      width="100%"
-    />
+    <<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
   </picture>
 </p>
+
