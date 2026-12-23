@@ -122,10 +122,20 @@ Me apasiona diseñar y construir soluciones tecnológicas bien estructuradas, co
   <br />
   <p align="center">
     <a href="https://github.com/JheffDeve">
-      <img
-        src="https://github-profile-trophy-seven-murex.vercel.app/?username=JheffDeve&theme=tokyonight&no-frame=false&column=6&margin-w=12&margin-h=12"
-        alt="Trofeos de perfil de GitHub de JheffDeve"
-      />
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="https://raw.githubusercontent.com/JheffDeve/Jheffdeve/output/github-trophy-dark.svg"
+        />
+        <source
+          media="(prefers-color-scheme: light)"
+          srcset="https://raw.githubusercontent.com/JheffDeve/Jheffdeve/output/github-trophy.svg"
+        />
+        <img
+          src="https://raw.githubusercontent.com/JheffDeve/Jheffdeve/output/github-trophy-dark.svg"
+          alt="Trofeos de perfil de GitHub de JheffDeve"
+        />
+      </picture>
     </a>
   </p>
 </details>
