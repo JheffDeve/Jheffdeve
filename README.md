@@ -147,26 +147,11 @@ Me apasiona diseñar y construir soluciones tecnológicas bien estructuradas, co
 </h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jheferson-vargas-316434430" target="_blank">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D"
-      alt="LinkedIn"
-    />
-  </a>
-  &nbsp;
-  <a href="mailto:jheffdev2004@gmail.com">
-    <img
-      src="https://img.shields.io/badge/jheffdev2004%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8"
-      alt="Correo electrónico"
-    />
-  </a>
-  &nbsp;
-  <a href="https://github.com/JheffDeve" target="_blank">
-    <img
-      src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"
-      alt="GitHub"
-    />
-  </a>
+  <a href="https://www.linkedin.com/in/jheferson-vargas-316434430" target="_blank"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" height="24" align="absmiddle" alt="" />&nbsp;LinkedIn</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:jheffdev2004@gmail.com"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/google-gmail.svg" height="22" align="absmiddle" alt="" />&nbsp;jheffdev2004@gmail.com</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/JheffDeve" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /><img src="https://cdn.simpleicons.org/github/181717" height="24" align="absmiddle" alt="" /></picture>&nbsp;GitHub</a>
 </p>
 
 ---
